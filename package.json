@@ -1,0 +1,47 @@
+{
+  "name": "webtoapp-vscode-extension",
+  "displayName": "WebsiteToApp",
+  "description": "Convert HTML, CSS, JavaScript, and React projects into Expo React Native apps.",
+  "version": "0.1.0",
+  "publisher": "purgglobal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/purgglobal/webToApp_vscode_extension.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:webtoapp.convert"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "webtoapp.convert",
+        "title": "Convert to React Native",
+        "category": "WebsiteToApp"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint extension.js worker.js src test",
+    "package": "vsce package",
+    "audit": "npm audit --omit=dev"
+  },
+  "dependencies": {
+    "websitetoapp": "github:purgglobal/webToApp#v0.1.0"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "eslint": "^9.39.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.31"
+  }
+}

@@ -1,0 +1,7 @@
+.git/**
+.gitignore
+.third-party-webtoapp/**
+.github/**
+test/**
+CODEBASE_MAP.md
+eslint.config.js
